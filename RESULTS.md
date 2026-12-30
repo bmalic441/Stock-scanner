@@ -1,29 +1,29 @@
-# Buy Scan — Tue Dec 29 · 3:43 PM ET
+# Buy Scan — Wed Dec 30 · 3:04 PM ET
 
 | # | Ticker | Price | Day | Score | Contract idea | Why |
 |---|--------|-------|-----|-------|---------------|-----|
-| 1 | **TSN** ! | $64.56 | +0.7% | 61 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 2 | **NET** S ! | $397.80 | +1.0% | 58 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 3 | **KMI** | $34.08 | +1.0% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; sector +1.3%, stock lagging (catch-up) |
-| 4 | **MO** | $77.76 | +0.3% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 5 | **OKE** | $95.43 | +0.9% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; sector +1.3%, stock lagging (catch-up) |
-| 6 | **SBUX** | $107.96 | +0.1% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 7 | **TYL** | $413.89 | +0.4% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 8 | **CVNA** S ! | $79.68 | -0.3% | 53 | Entry $79-80, exp 1/29, strike $80C, prem ~$3.88, BE $83.88 | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 9 | **BAX** | $25.90 | -1.5% | 51 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; RSI 50 pullback in uptrend |
-| 10 | **CAH** | $282.75 | +1.1% | 49 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 11 | **DIS** | $135.64 | +0.3% | 49 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 12 | **CVX** | $215.12 | +0.9% | 47 | — | above 200 SMA; closed strong yesterday; gap-up holding |
-| 13 | **NXPI** | $269.65 | -0.8% | 47 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 14 | **PTC** | $197.00 | +0.0% | 47 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
-| 15 | **AMGN** | $477.45 | +0.6% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 16 | **BDX** | $213.95 | +0.4% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 17 | **CMG** | $37.08 | +0.7% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 18 | **COR** | $367.55 | +0.6% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
-| 19 | **CRL** | $360.77 | -0.2% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption |
-| 20 | **DGX** | $273.16 | +0.6% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
+| 1 | **BR** | $196.52 | -0.8% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 2 | **DRI** | $248.38 | +0.4% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 3 | **OKTA** | $253.46 | +4.5% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 4 | **PG** | $173.96 | -0.8% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 5 | **PTC** | $197.05 | -0.1% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 6 | **RBRK** S ! | $162.38 | +8.7% | 53 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 7 | **KIM** | $24.81 | -1.5% | 50 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 8 | **ESS** | $276.17 | -1.2% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption |
+| 9 | **P** | $138.05 | +1.8% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
+| 10 | **TKO** | $223.27 | +0.5% | 46 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; gap-down reclaimed |
+| 11 | **AMZN** S | $270.80 | -1.2% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 12 | **COR** | $365.18 | -0.4% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 13 | **ECL** | $304.07 | -0.9% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 14 | **EXR** | $156.85 | -1.3% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 15 | **HUM** | $441.59 | -0.9% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 16 | **IBM** | $283.55 | -0.3% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 17 | **LMT** | $630.99 | +0.6% | 45 | — | SMAs stacked bullish (20>50>200); closed strong yesterday; gap-down reclaimed |
+| 18 | **MCD** | $288.94 | -0.4% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 19 | **MCK** | $1103.35 | -0.3% | 45 | — | SMAs stacked bullish (20>50>200); lower-wick absorption; closed strong yesterday |
+| 20 | **OMC** | $91.15 | +0.1% | 45 | — | SMAs stacked bullish (20>50>200); closed strong yesterday; gap-down reclaimed |
 
 S = watchlist · ! = alerted today
 
-Buy alerts today: TSN, NET, CVNA
+Buy alerts today: RBRK
 Exit alerts today: —
